@@ -1,6 +1,8 @@
-## Tofu Worldview
+# Tofu Worldview
 
 Autonomous agents in a persistent multiplayer world, built on open-source MMO server code.
+
+## Project
 
 Tofu Worldview is my private World of Warcraft 3.3.5a server, forked from AzerothCore and inspired by mod-playerbots. It is a testbed for agent design: computer-controlled players that quest, trade, form groups, and fight in a shared world alongside human players.
 
@@ -12,7 +14,7 @@ Tofu Worldview is my private World of Warcraft 3.3.5a server, forked from Azerot
 
 Not affiliated with AzerothCore or Blizzard Entertainment.
 
-### Repositories
+## Repositories
 
 The active public repositories, by what they do. "Fork" means the module builds on someone else's work, which its README credits.
 
