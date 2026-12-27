@@ -4,7 +4,7 @@ Autonomous agents in a persistent multiplayer world, built on open-source MMO se
 
 ## Project
 
-Tofu Worldview is my private World of Warcraft 3.3.5a server, forked from AzerothCore and inspired by mod-playerbots. It is a testbed for agent design: computer-controlled players that quest, trade, form groups, and fight in a shared world alongside human players.
+Tofu Worldview is a World of Warcraft 3.3.5a private server, forked from AzerothCore and inspired by mod-playerbots. It is a testbed for agent design: computer-controlled players that quest, trade, form groups, and fight in a shared world alongside human players.
 
 - **Agents:** computer-controlled players with roles, group behavior, and commands, extended through the playerbots modules here.
 - **Testbed:** a full game world with combat, economy, quests, and social systems, where agent behavior can be observed and changed live.
