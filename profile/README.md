@@ -1,11 +1,15 @@
 ## Tofu Worldview
 
-Imagine a small online world that runs on one computer at home: a persistent map with towns, wildlife, quests, an economy, and a few hundred computer-controlled characters who quest, trade, group up, and fight alongside the handful of real people who log in. That's Tofu Worldview.
+Autonomous agents in a persistent multiplayer world, built on open-source MMO server code.
 
-Under the hood it's a private server for World of Warcraft: Wrath of the Lich King (the 2010 version), built on [AzerothCore](https://www.azerothcore.org/), an open-source C++ reimplementation of the game's server, and the [mod-playerbots](https://github.com/mod-playerbots/mod-playerbots) project for the computer-controlled players.
+Tofu Worldview is a private World of Warcraft 3.3.5a server built on [AzerothCore](https://www.azerothcore.org/) and [mod-playerbots](https://github.com/mod-playerbots/mod-playerbots). It is a testbed for agent design: computer-controlled players that quest, trade, form groups, and fight in a shared world alongside human players.
 
-Why build it? Partly for fun, and partly because it's a great sandbox for things I care about as a CS researcher: lots of autonomous agents sharing one world, behavior you can watch and tune live, and a large, long-lived open-source codebase to work in.
+- **Agents:** computer-controlled players with roles, group behavior, and commands, extended through the playerbots modules here.
+- **Testbed:** a full game world with combat, economy, quests, and social systems, where agent behavior can be observed and changed live.
+- **Open source:** every module, fork, tool, and client patch is public, so the work is transparent and reusable.
 
-The server itself is just for me and a few friends. The code is all here and open source: my own modules, forks of community modules with fixes and new features, and the tools and client patches that tie it together. Where a fix or feature is useful beyond this server, the goal is to send it back to AzerothCore and the module authors.
+**Links:** [AzerothCore](https://github.com/azerothcore/azerothcore-wotlk) · [mod-playerbots](https://github.com/mod-playerbots/mod-playerbots)
+
+**Disclosure:** this is a personal side project, maintained for one small private server. It is not built for deployment, scale, or production use, and it comes with no support.
 
 Not affiliated with AzerothCore or Blizzard Entertainment.
