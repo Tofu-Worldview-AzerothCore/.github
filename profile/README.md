@@ -8,7 +8,6 @@ Tofu Worldview is my private World of Warcraft 3.3.5a server, forked from Azerot
 - **Testbed:** a full game world with combat, economy, quests, and social systems, where agent behavior can be observed and changed live.
 - **Open source:** every module, fork, tool, and client patch is public, so the work is transparent and reusable.
 
-
 **Disclosure:** this is a personal side project, maintained for one small private server. It is not built for deployment, scale, or production use, and it comes with no support.
 
 Not affiliated with AzerothCore or Blizzard Entertainment.
