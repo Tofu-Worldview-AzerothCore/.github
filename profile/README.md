@@ -69,6 +69,7 @@ The active public repositories, by what they do. "Fork" means the module builds 
 
 - [mod-tofu-dynamic-scaling](https://github.com/Tofu-Worldview-AzerothCore/mod-tofu-dynamic-scaling): Scales dungeons and raids to the group (fork).
 - [mod-tofu-raid-buffs](https://github.com/Tofu-Worldview-AzerothCore/mod-tofu-raid-buffs): Keeps group spells balanced when they reach a whole raid.
+- [mod-tofu-spell-fixes](https://github.com/Tofu-Worldview-AzerothCore/mod-tofu-spell-fixes): Makes class spells do what their tooltips say.
 - [mod-tofu-battlegrounds](https://github.com/Tofu-Worldview-AzerothCore/mod-tofu-battlegrounds): Separate daily rewards for two battleground bonuses.
 - [mod-tofu-buff-vendor](https://github.com/Tofu-Worldview-AzerothCore/mod-tofu-buff-vendor): Shops for level 19 battleground characters.
 - [mod-tofu-fly-in-old-world](https://github.com/Tofu-Worldview-AzerothCore/mod-tofu-fly-in-old-world): Flying on the two original continents (fork).
